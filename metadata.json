@@ -1,0 +1,6 @@
+{
+  "name": "Math Star Kids",
+  "description": "Interactive early childhood math learning app for ages 4-7 with numbers 1-20, picture counting, addition, subtraction, multiplication, visual fractions, daily quizzes, fun math games, voice feedback, rewards, and parent progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
